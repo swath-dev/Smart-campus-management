@@ -1,7 +1,6 @@
-
+Campus automation system (attendance, events, notices)
   # Smart Campus Management System UI
 
-  This is a code bundle for Smart Campus Management System UI. The original project is available at https://www.figma.com/design/J51lX4wqT4SA2F3uAxMXMY/Smart-Campus-Management-System-UI.
 
   ## Running the code
 
